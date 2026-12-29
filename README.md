@@ -1,2 +1,1 @@
-Dashboard de vendas da Xbox Game Pass Subscription Sales
-![Dashboard](dashboard.png)
+Dashboard de vendas da Xbox Game Pass Subscription Sales feito a partir da aula de Excel na Dio com Mentor Felipe Aguiar. Os dados são fictícios utilizados somente para estudo e treino dos demais projetos elaborados.
